@@ -5,3 +5,8 @@ En este proyecto se hace uso de las habilidades para el desarrollo backend con J
 
 
 ![image](https://github.com/lbarzagam/portafolio/assets/96958033/cf1d2e50-6247-4e71-8a95-7881ebe59e92)
+
+
+Ejecutando el endpoint para obtener los productos de la api escuela
+
+![image](https://github.com/lbarzagam/portafolio/assets/96958033/3f7b0af4-74a2-4d14-ade9-10979d32ca9b)
